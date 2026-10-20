@@ -1,7 +1,7 @@
 # PP-SPEC-053: Proof of Efficacy Mapping to NIST AI 600-1, AI RMF Generative AI Profile
 
 **Status:** DRAFT v0.1
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®
+**Author:** Craig Thomas Ellrod
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-053-NIST-AI-600-1-Generative-AI-Profile-Mapping.md`](./PP-SPEC-053-NIST-AI-600-1-Generative-AI-Profile-Mapping.md)

@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-053: Proof of Efficacy Mapping to NIST AI 600-1, AI RMF Generative AI Profile
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
